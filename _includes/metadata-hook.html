@@ -1,2 +1,39 @@
 <!-- Professional Portfolio Enhancements -->
 <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var topbar = document.getElementById('topbar');
+    if (!topbar || document.getElementById('quick-nav')) return;
+
+    var nav = document.createElement('nav');
+    nav.id = 'quick-nav';
+    nav.setAttribute('aria-label', 'Primary navigation');
+
+    var base = '{{ "" | relative_url }}';
+    var path = window.location.pathname;
+
+    var homeLink = document.createElement('a');
+    homeLink.href = base + '/';
+    homeLink.textContent = 'Home';
+    if (path === base + '/' || path === '/') {
+      homeLink.className = 'active';
+    }
+
+    var aboutLink = document.createElement('a');
+    aboutLink.href = base + '/about/';
+    aboutLink.textContent = 'About';
+    if (path.indexOf('/about') !== -1) {
+      aboutLink.className = 'active';
+    }
+
+    nav.appendChild(homeLink);
+    nav.appendChild(aboutLink);
+
+    var searchTrigger = document.getElementById('search-trigger');
+    if (searchTrigger && searchTrigger.parentNode === topbar) {
+      topbar.insertBefore(nav, searchTrigger);
+    } else {
+      topbar.appendChild(nav);
+    }
+  });
+</script>
