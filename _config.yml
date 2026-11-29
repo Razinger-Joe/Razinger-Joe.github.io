@@ -27,18 +27,15 @@ defaults:
 # SEO & IDENTITY
 # ============================================================
 
-# MODIFIED: Used your name for personal branding
-title: Josef Razinger 
-# MODIFIED: A tagline that bridges Software Eng + Cyber (The DevSecOps angle)
-tagline: Software Engineer | Offensive Security | DevSecOps & AI
-# MODIFIED: Detailed description for SEO indexing of your key projects
+title: Josef Razinger
+tagline: Software Engineer · Cybersecurity · DevSecOps & AI
 description: >-
-  Technical writeups on offensive security, CTF walkthroughs, and malware 
-  analysis. Focused on breaking labs, identifying vulnerabilities, and 
-  architecting secure, AI-driven systems like EpiPredict and Netfluenz. 
-  Bridging the gap between exploit development and secure software engineering
+  Software Engineer with hands-on experience in penetration testing,
+  SOC operations, vulnerability management, and infrastructure automation.
+  Portfolio featuring AI-driven platforms, security tools, and
+  hackathon-winning projects. Open to opportunities in software engineering,
+  cybersecurity, and DevSecOps.
 
-# CHANGE THIS to your actual GitHub Pages URL
 url: "https://razinger-joe.github.io"
 
 github:
@@ -53,12 +50,10 @@ twitter:
 
 social:
   name: Josef Razinger
-  email: # your-email@domain.com
+  email: razingerjosef@gmail.com
   links:
     - https://github.com/Razinger-Joe
     - https://linkedin.com/in/josef-razinger
-    # - https://tryhackme.com/p/your_username    # Recommended: Add your THM/HTB here
-    # - https://app.hackthebox.com/profile/id
 
 # ============================================================
 # ANALYTICS & VISITOR INSIGHTS
@@ -66,47 +61,40 @@ social:
 
 analytics:
   google:
-    id: # G-XXXXXXXXXX (Optional)
-  goatcounter:
-    id: # your-id (Privacy-friendly analytics for the security-conscious)
-
-pageviews:
-  provider: goatcounter # Shows how many people read your writeups
+    id: # G-XXXXXXXXXX (Optional — add your Google Analytics ID)
 
 # ============================================================
-# THEME & UI - "The Hacker Aesthetic"
+# THEME & UI
 # ============================================================
 
-# MODIFIED: Forced Dark Mode. 
-# WHY: In the security community, dark mode is the industry standard for readability and vibe.
 theme_mode: dark
 
-# Avatar: Use a professional photo or a clean terminal-style icon
+# Avatar: Use a professional headshot
 avatar: /assets/img/avatar.png
 
-# Social Preview: This is what appears when you share your link on LinkedIn
+# Social Preview: What appears when sharing on LinkedIn / Twitter
 social_preview_image: /assets/img/site-preview.png
 
 # ============================================================
 # TECHNICAL FEATURES
 # ============================================================
 
-toc: true # Essential for long "Malware Analysis" or "CTF Walkthrough" posts
+toc: true
 
 comments:
-  provider: giscus # Uses GitHub Discussions (Very dev-friendly)
+  provider: giscus
   giscus:
     repo: Razinger-Joe/Razinger-Joe.github.io
     repo_id: # Get this from giscus.app
     category: Announcements
     category_id: # Get this from giscus.app
     mapping: pathname
-    reactions_enabled: 1 # Allows readers to "Upvote" your writeups
+    reactions_enabled: 1
 
 pwa:
-  enabled: true # Makes your site "installable" on mobile phones
+  enabled: true
 
-paginate: 8 # Better for mobile scrolling speed
+paginate: 8
 
 # ============================================================
 # KRAMDOWN (SYNTAX HIGHLIGHTING)
@@ -116,4 +104,4 @@ kramdown:
   syntax_highlighter: rouge
   syntax_highlighter_opts:
     block:
-      line_numbers: true # Essential so readers can reference specific lines in your code snippets
+      line_numbers: true
