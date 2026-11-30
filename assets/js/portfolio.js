@@ -94,9 +94,28 @@
     });
   }
 
+  function unregisterStaleServiceWorkers() {
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function (regs) {
+        regs.forEach(function (reg) { reg.unregister(); });
+      });
+    }
+  }
+
+  function initPostBackBar() {
+    if (document.querySelector(".hero") || document.querySelector(".post-back-bar")) return;
+    var bar = document.createElement("nav");
+    bar.className = "post-back-bar";
+    bar.setAttribute("aria-label", "Back to portfolio");
+    bar.innerHTML = '<a href="/">&larr; Back to Portfolio</a><a href="/#projects">All Projects</a>';
+    document.body.prepend(bar);
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
+    unregisterStaleServiceWorkers();
     initScrollReveal();
     initFloatingNav();
     initProjectFilters();
+    initPostBackBar();
   });
 })();

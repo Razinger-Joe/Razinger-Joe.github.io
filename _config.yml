@@ -22,6 +22,11 @@ defaults:
     values:
       layout: page
       permalink: /:title/
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
 
 # ============================================================
 # SEO & IDENTITY
@@ -92,7 +97,7 @@ comments:
     reactions_enabled: 1
 
 pwa:
-  enabled: true
+  enabled: false
 
 paginate: 8
 

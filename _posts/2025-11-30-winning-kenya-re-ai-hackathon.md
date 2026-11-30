@@ -1,4 +1,5 @@
 ---
+layout: post
 title: "48 Hours, One Architecture, 1st Place: Winning the Kenya Re #AI4Insurance Hackathon"
 date: 2025-11-30 09:00:00 +0300
 pin: true

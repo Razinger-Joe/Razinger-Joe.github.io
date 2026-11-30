@@ -100,6 +100,42 @@ footer.d-flex {
 body, html {
   background: var(--white) !important;
   color: var(--text-primary) !important;
+  overflow-x: hidden !important;
+}
+
+/* Clean readable container for blog post / case study pages */
+body[data-layout="post"] #main-wrapper article,
+article:has(.post-content):not(:has(.hero)) {
+  max-width: 820px !important;
+  margin: 4.5rem auto 4rem !important;
+  padding: 0 1.5rem !important;
+}
+
+.post-back-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 0.75rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  font-family: 'Inter', sans-serif;
+}
+
+.post-back-bar a {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+  text-decoration: none;
+}
+
+.post-back-bar a:hover {
+  color: var(--gold);
 }
 
 html[data-mode="dark"] body,
