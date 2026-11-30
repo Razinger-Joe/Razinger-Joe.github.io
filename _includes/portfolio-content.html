@@ -112,7 +112,10 @@
           <span>Data Pipelines</span>
         </div>
         <div class="card-links">
-          <a href="/posts/winning-kenya-re-ai-hackathon/">Read Case Study &rarr;</a>
+          {% assign hackathon_post = site.posts.first %}
+          {% if hackathon_post %}
+          <a href="{{ hackathon_post.url | relative_url }}">Read Case Study &rarr;</a>
+          {% endif %}
           <a href="https://github.com/Razinger-Joe" target="_blank" rel="noopener">GitHub &nearr;</a>
         </div>
       </div>
