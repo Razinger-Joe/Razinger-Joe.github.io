@@ -1,5 +1,52 @@
-<!-- Professional Portfolio Enhancements -->
+<!-- JSON-LD Structured Data for recruiter discoverability -->
 <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Josef Razinger",
+  "url": "https://razinger-joe.github.io",
+  "jobTitle": "Software Engineer",
+  "description": "Software Engineer with hands-on experience in penetration testing, SOC operations, vulnerability management, and infrastructure automation.",
+  "email": "razingerjosef@gmail.com",
+  "sameAs": [
+    "https://github.com/Razinger-Joe",
+    "https://linkedin.com/in/josef-razinger"
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Kisii University"
+  },
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Certified Ethical Hacker (CEH)",
+      "credentialCategory": "Professional Certification"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Kubernetes and Cloud Native Associate (KCNA)",
+      "credentialCategory": "Professional Certification"
+    }
+  ],
+  "knowsAbout": [
+    "Software Engineering",
+    "Penetration Testing",
+    "Python",
+    "TypeScript",
+    "React",
+    "FastAPI",
+    "Docker",
+    "Kubernetes",
+    "SOC Operations",
+    "DevSecOps",
+    "Machine Learning",
+    "REST API Design"
+  ]
+}
+</script>
+
 <script>
   document.addEventListener('DOMContentLoaded', function () {
     var topbar = document.getElementById('topbar');

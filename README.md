@@ -1,43 +1,44 @@
-# Chirpy Starter
+# Josef Razinger — Software Engineer
 
-[![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;
-[![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
+[![Portfolio](https://img.shields.io/badge/Portfolio-razinger--joe.github.io-3b82f6?style=for-the-badge&logo=github-pages)](https://razinger-joe.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-josef--razinger-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/josef-razinger)
+[![Email](https://img.shields.io/badge/Email-razingerjosef%40gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:razingerjosef@gmail.com)
 
-When installing the [**Chirpy**][chirpy] theme through [RubyGems.org][gem], Jekyll can only read files in the folders
-`_data`, `_layouts`, `_includes`, `_sass` and `assets`, as well as a small part of options of the `_config.yml` file
-from the theme's gem. If you have ever installed this theme gem, you can use the command
-`bundle info --path jekyll-theme-chirpy` to locate these files.
+---
 
-The Jekyll team claims that this is to leave the ball in the user’s court, but this also results in users not being
-able to enjoy the out-of-the-box experience when using feature-rich themes.
+**Software Engineer** with hands-on experience in penetration testing, SOC operations, vulnerability management, and infrastructure automation. Skilled in developing secure systems, conducting risk assessments, and leading hackathon-winning technical projects.
 
-To fully use all the features of **Chirpy**, you need to copy the other critical files from the theme's gem to your
-Jekyll site. The following is a list of targets:
+## 🏆 Highlights
 
-```shell
-.
-├── _config.yml
-├── _plugins
-├── _tabs
-└── index.html
-```
+- **1st Place** — Kenya Re #AI4Insurance Hackathon 2025 (Team Code254)
+- **Certified Ethical Hacker (CEH)** — Cyber Shujaa
+- **Kubernetes & Cloud Native Associate (KCNA)**
+- **BSc Software Engineering** — Kisii University (2022–2026)
 
-To save you time, and also in case you lose some files while copying, we extract those files/configurations of the
-latest version of the **Chirpy** theme and the [CD][CD] workflow to here, so that you can start writing in minutes.
+## 🛠 Tech Stack
 
-## Usage
+**Languages:** Python · TypeScript · JavaScript  
+**Frameworks:** React · Next.js · FastAPI · Django · Node.js  
+**Security:** Penetration Testing · Burp Suite · Nmap · Metasploit · Wazuh SIEM · OpenVAS  
+**Cloud & DevOps:** Docker · Kubernetes · Ansible · Terraform · GitHub Actions  
+**Databases:** PostgreSQL · MySQL
 
-Check out the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
+## 🚀 Featured Projects
 
-## Contributing
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **[Autonomous Underwriter DSS](https://razinger-joe.github.io)** | ML risk-scoring engine — 1st Place Kenya Re Hackathon | Python · scikit-learn · REST APIs |
+| **[Epi-Predict](https://github.com/Razinger-Joe/EpiPredict-Kenya-AI)** | AI disease detection via social media NLP | Python · spaCy · Hugging Face |
+| **[Process-Flow](https://razinger-joe.github.io)** | Visual workflow & automation engine | React · TypeScript · FastAPI · Redis |
+| **[GRC Audit Shield](https://github.com/Razinger-Joe/GRC-Audit-Shield)** | Governance, Risk & Compliance management | React · Tailwind · Node.js |
+| **[Netfluenz 2.0](https://github.com/Razinger-Joe/Netfluenz-2.0)** | Social media influence analytics | React · Supabase · PostgreSQL |
 
-This repository is automatically updated with new releases from the theme repository. If you encounter any issues or want to contribute to its improvement, please visit the [theme repository][chirpy] to provide feedback.
+## 📫 Contact
 
-## License
+- **Portfolio:** [razinger-joe.github.io](https://razinger-joe.github.io)
+- **LinkedIn:** [josef-razinger](https://linkedin.com/in/josef-razinger)
+- **Email:** razingerjosef@gmail.com
 
-This work is published under [MIT][mit] License.
+---
 
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
-[CD]: https://en.wikipedia.org/wiki/Continuous_deployment
-[mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE
+> *Built with [Jekyll](https://jekyllrb.com/) and the [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) theme.*
