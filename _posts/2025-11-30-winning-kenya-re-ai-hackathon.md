@@ -1,8 +1,6 @@
 ---
 title: "48 Hours, One Architecture, 1st Place: Winning the Kenya Re #AI4Insurance Hackathon"
 date: 2025-11-30 09:00:00 +0300
-categories: [Engineering, Hackathons]
-tags: [ai, machine-learning, python, rest-api, leadership, insurtech]
 pin: true
 description: >-
   How Team Code254 designed, built, and pitched an Autonomous Underwriter Decision
